@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: "Arial", sans-serif;
+}
+
+
+/* Card Design */
+.card {
+  border: none;
+  border-radius: 20px;
+  background-color: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+
+/* Headings */
+h1,
+h2 {
+  color: #4b0082;
+  font-weight: bold;
+}
+
+
+/* Input fields */
+.form-control {
+  border-radius: 10px;
+  padding: 12px;
+}
+
+
+/* Buttons */
+.btn {
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: bold;
+}
+
+
+.btn-primary {
+  background-color: #4b0082;
+  border: none;
+}
+
+
+.btn-primary:hover {
+  background-color: #6a0dad;
+}
+
+
+.btn-success {
+  background-color: #198754;
+  border: none;
+}
+
+
+/* Dashboard Cards */
+.row .card {
+  transition: 0.3s;
+}
+
+
+.row .card:hover {
+  transform: translateY(-5px);
+}
+
+
+/* Table */
+.table {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+
+th {
+  background-color: #4b0082;
+  color: white;
+}
+
+
+/* Center content */
+.container {
+  padding-top: 30px;
+}
